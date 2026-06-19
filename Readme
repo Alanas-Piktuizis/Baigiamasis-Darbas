@@ -1,0 +1,7 @@
+To launch server
+cd server
+node server.js
+
+To launch client
+cd client
+npm run dev
